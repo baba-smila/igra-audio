@@ -17,6 +17,9 @@ export const AudioAnalysisOptions: AudioAnalysisOptions = {
 
 export const AudioAnalysisPluginOptionsPaths: SketchPaths<AudioAnalysisOptions> = {
   bindings: {
+    frequency: { label: 'Analyze frequency' },
+    waveform: { label: 'Analyze waveform' },
+    bpm: { label: 'Analyze BPM' },
     resource: {
       options: null,
     },
@@ -24,36 +27,32 @@ export const AudioAnalysisPluginOptionsPaths: SketchPaths<AudioAnalysisOptions> 
       options: toObject([32, 64, 128, 256, 512, 1024, 2048, 4096, 8192]),
     },
     interval: {
+      min: 0,
       max: 1000,
     },
     advanced: {
+      volume: {
+        algorithm: { options: toObject(['amplitude', 'average']) },
+        threshold: { min: 0, max: 1, step: 0.01 },
+      },
       smoothingTimeConstant: {
         min: 0,
         max: 1,
         step: 0.01,
       },
-      maxDecibel: {
-        min: -100,
-        max: 0,
+      decibel: {
+        min: { min: -100, max: 0, step: 1 },
+        max: { min: -100, max: 0, step: 1 },
       },
-      minDecibel: {
-        min: -100,
-        max: 0,
+      frequency: {
+        min: { min: 0, max: 20000, step: 10 },
+        max: { min: 0, max: 20000, step: 10 },
       },
-      minFrequency: {
-        min: 0,
-        max: 20000,
-        step: 10,
-      },
-      maxFrequency: {
-        min: 0,
-        max: 20000,
-        step: 10,
-      },
-      contrastIntensity: {
-        min: 0,
-        max: 1,
-        step: 0.01,
+      onset: {
+        sensitivity: { min: 0, max: 5, step: 0.1 },
+        windowSize: { min: 1, max: 256, step: 1 },
+        refractoryMs: { min: 0, max: 1000, step: 10 },
+        minEnergy: { min: 0, max: 1, step: 0.01 },
       },
     },
     mapping: {

@@ -78,8 +78,9 @@ All options are live-tunable from the sketch pane (Tweakpane):
 - `binCount` — FFT size, 32–8192 (default 2048)
 - `interval` — analysis update rate in ms (default 50)
 - `bpm` — toggle realtime BPM detection (default `true`)
-- `advanced` — smoothing, decibel range, high/low-pass frequency bounds, volume mode
-- `advanced.onset` — hit-detection tuning: `sensitivity`, `refractoryMs`, `minEnergy`
+- `advanced` — smoothing, decibel range, high/low-pass frequency bounds, and
+  `volume.algorithm` (`amplitude` or `average`) and `volume.threshold` (0–1)
+- `advanced.onset` — hit-detection tuning: `sensitivity`, `windowSize`, `refractoryMs`, `minEnergy`
 - `mapping` — default `AudioMapping` options
 
 ## Development (this repo)
