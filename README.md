@@ -5,10 +5,10 @@ Audio-analysis plugin for **IGRAjs**. Turns a microphone or audio file into sket
 ## Install
 
 ```bash
-pnpm add @igrajs/audio
+pnpm add @igrajs/audio@next
 ```
 
-Requires `@igrajs/core` (peer workspace package).
+Requires a compatible `@igrajs/core` release.
 
 ## Usage in a sketch
 
