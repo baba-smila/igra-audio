@@ -95,4 +95,4 @@ pnpm test        # vitest unit suite (DSP math, onset detection, mapping)
 
 - [AGENTS.md](AGENTS.md) — full architecture deep-dive
 - [IMPROVEMENTS.md](IMPROVEMENTS.md) — findings log and remaining improvement plan
-- Core framework: [../core/README.md](../core/README.md)
+- Core framework: [@igrajs/core](https://github.com/baba-smila/igra-core)

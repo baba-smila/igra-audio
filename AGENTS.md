@@ -2,7 +2,7 @@
 
 Audio-analysis plugin for IGRAjs: wraps Web Audio into a sketch-friendly metrics engine with realtime BPM + beat grid, instrument band/onset detection, spectral features, frequency→array mapping, and canvas visualization helpers.
 
-**Package facts:** `@igrajs/audio` · ESM · main `dist/audio/src/index.js` · build = SWC (no typecheck), watch = `tsc -w`, test = `vitest` (`pnpm test`, suite in [test/](test/)) · deps: `@igrajs/core` (workspace), `rxjs`, `realtime-bpm-analyzer`, `lodash` · exports map TS sources with wildcard subpaths (`@igrajs/audio/analyser`, `/mapping`).
+**Package facts:** `@igrajs/audio` · ESM · main `dist/index.js` · build = SWC (no typecheck), watch = `tsc -w`, test = `vitest` (`pnpm test`, suite in [test/](test/)) · deps: `@igrajs/core`, `rxjs`, `realtime-bpm-analyzer`, `lodash` · exports map TS sources with wildcard subpaths (`@igrajs/audio/analyser`, `/mapping`).
 
 ## The three-layer split — keep it
 
